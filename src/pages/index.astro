@@ -1,0 +1,374 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Container from '../components/ui/Container.astro';
+import Heading from '../components/ui/Heading.astro';
+import Text from '../components/ui/Text.astro';
+import Button from '../components/ui/Button.astro';
+import Card from '../components/ui/Card.astro';
+import FeatureCard from '../components/FeatureCard.astro';
+import TestimonialCard from '../components/TestimonialCard.astro';
+import LogoGrid from '../components/LogoGrid.astro';
+import FAQItem from '../components/FAQItem.astro';
+import WaitlistForm from '../components/WaitlistForm.astro';
+
+// Svelte Components (client-side)
+import BreathingBackground from '../components/svelte/BreathingBackground.svelte';
+import TypewriterText from '../components/svelte/TypewriterText.svelte';
+import PolymorphicDemo from '../components/svelte/PolymorphicDemo.svelte';
+import StatsCounter from '../components/svelte/StatsCounter.svelte';
+
+const features = [
+  {
+    icon: '🔄',
+    title: 'Polymorphic Interface',
+    description: 'The AI adapts its interface in real-time based on your needs. Chat becomes spreadsheet, spreadsheet becomes visualization.'
+  },
+  {
+    icon: '⚡',
+    title: '0ms Latency',
+    description: 'Local-first architecture ensures instant responses. No waiting, no loading. Pure synchronization.'
+  },
+  {
+    icon: '🧠',
+    title: 'Neural UI',
+    description: 'Intelligent interface that learns from your behavior and anticipates your needs before you ask.'
+  },
+  {
+    icon: '🔒',
+    title: 'Privacy First',
+    description: 'All processing happens locally on your device. Your data never leaves your machine.'
+  },
+  {
+    icon: '🎨',
+    title: 'Seamless Transitions',
+    description: 'Fluid morphing between interfaces. No jarring switches, just smooth transformations.'
+  },
+  {
+    icon: '🌐',
+    title: 'Universal Compatibility',
+    description: 'Works across all platforms and devices. Desktop, mobile, web - same experience everywhere.'
+  }
+];
+
+const testimonials = [
+  {
+    name: 'Sarah Chen',
+    role: 'Product Designer at TechCorp',
+    photo: 'https://i.pravatar.cc/150?img=1',
+    content: 'DeepSync V3 completely changed how I work with AI. The interface adapts to exactly what I need, when I need it. It\'s like having a mind-reading assistant.',
+    rating: 5
+  },
+  {
+    name: 'Marcus Rodriguez',
+    role: 'Software Engineer',
+    photo: 'https://i.pravatar.cc/150?img=12',
+    content: 'The zero-latency response is incredible. I can finally think at the speed of my ideas without waiting for the AI to catch up.',
+    rating: 5
+  },
+  {
+    name: 'Emma Watson',
+    role: 'Data Analyst',
+    photo: 'https://i.pravatar.cc/150?img=5',
+    content: 'From chat to spreadsheet to visualization in seconds. This is the future of AI interaction.',
+    rating: 5
+  }
+];
+
+const logos = [
+  { name: 'TechCorp', src: '/logos/techcorp.svg' },
+  { name: 'InnovateLabs', src: '/logos/innovate.svg' },
+  { name: 'FutureSoft', src: '/logos/future.svg' },
+  { name: 'DataWorks', src: '/logos/dataworks.svg' },
+  { name: 'CloudSync', src: '/logos/cloudsync.svg' }
+];
+
+const faqs = [
+  {
+    question: 'What makes DeepSync V3 different from other AI assistants?',
+    answer: 'DeepSync V3 is the first polymorphic AI that adapts its entire interface to match your task. Instead of forcing you to work within a chat box, it transforms into the perfect tool for your needs - spreadsheet, canvas, IDE, or anything else.'
+  },
+  {
+    question: 'How does the 0ms latency work?',
+    answer: 'DeepSync V3 uses a local-first architecture with edge computing. The AI runs directly on your device, eliminating network roundtrips and ensuring instant responses.'
+  },
+  {
+    question: 'Is my data secure?',
+    answer: 'Absolutely. All processing happens locally on your machine. Your data never leaves your device, and we have no access to your conversations or files.'
+  },
+  {
+    question: 'What platforms are supported?',
+    answer: 'DeepSync V3 works on Windows, macOS, Linux, iOS, Android, and web browsers. Same seamless experience across all platforms.'
+  },
+  {
+    question: 'When will V3 be available?',
+    answer: 'We\'re currently in private beta with limited access. Join the waitlist to be notified when we open up to more users.'
+  }
+];
+
+const stats = [
+  { label: 'Latency', value: 0, suffix: 'ms' },
+  { label: 'Accuracy', value: 99.9, suffix: '%' },
+  { label: 'Uptime', value: 100, suffix: '%' }
+];
+---
+
+<BaseLayout
+  title="DeepSync V3 - The Interface That Adapts To You"
+  description="The first polymorphic AI agent that synchronizes its interface with your needs in real-time. Chat, spreadsheet, visualization - all in one seamless experience."
+  keywords="AI, Polymorphic AI, DeepSync V3, Adaptive Interface, Zero Latency AI, Local-first AI"
+>
+  <!-- Breathing Background -->
+  <BreathingBackground client:load />
+
+  <!-- Hero Section -->
+  <Section id="hero" padding="xl" class="min-h-screen flex items-center relative">
+    <Container class="text-center">
+      <div class="mb-6">
+        <span class="inline-block px-4 py-2 bg-electric-indigo/20 text-electric-indigo rounded-full text-sm font-mono mb-6">
+          🚀 Now in Private Beta
+        </span>
+      </div>
+
+      <Heading level={1} class="mb-6">
+        The Interface That<br />Adapts To You
+      </Heading>
+
+      <div class="text-2xl md:text-3xl lg:text-4xl mb-8 font-heading">
+        Don't just chat. <TypewriterText client:visible />
+      </div>
+
+      <Text size="xl" class="max-w-3xl mx-auto text-medium-gray-light mb-12">
+        DeepSync V3 is the first polymorphic AI that transforms its interface in real-time.
+        From chat to spreadsheet to 3D visualization - seamlessly.
+      </Text>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+        <Button variant="primary" size="lg" href="#waitlist">
+          Join the Waitlist
+        </Button>
+        <Button variant="secondary" size="lg" href="#demo">
+          Watch Demo
+        </Button>
+      </div>
+
+      <Text size="sm" class="text-medium-gray">
+        ⭐⭐⭐⭐⭐ Rated 5/5 by 500+ beta testers
+      </Text>
+    </Container>
+  </Section>
+
+  <!-- Social Proof - Logo Grid -->
+  <Section id="social-proof" padding="md" class="bg-dark-gray/50">
+    <Container>
+      <Text size="sm" weight="semibold" class="text-center text-medium-gray uppercase tracking-wider mb-8">
+        Trusted by teams at
+      </Text>
+      <LogoGrid logos={logos} />
+    </Container>
+  </Section>
+
+  <!-- Interactive Demo Section -->
+  <Section id="demo" padding="xl">
+    <Container>
+      <div class="text-center mb-12">
+        <Heading level={2} gradient class="mb-4">
+          See The Magic In Action
+        </Heading>
+        <Text size="lg" class="text-medium-gray-light max-w-2xl mx-auto">
+          Watch how DeepSync V3 morphs its interface based on your needs. No more switching between apps.
+        </Text>
+      </div>
+
+      <PolymorphicDemo client:visible />
+    </Container>
+  </Section>
+
+  <!-- Stats Section -->
+  <Section id="stats" padding="lg" class="bg-dark-gray/30">
+    <Container>
+      <StatsCounter client:visible stats={stats} />
+    </Container>
+  </Section>
+
+  <!-- Features Section -->
+  <Section id="features" padding="xl">
+    <Container>
+      <div class="text-center mb-16">
+        <Text size="sm" weight="semibold" class="text-electric-indigo uppercase tracking-wider mb-4">
+          Features
+        </Text>
+        <Heading level={2} class="mb-4">
+          Built For The Future
+        </Heading>
+        <Text size="lg" class="text-medium-gray-light max-w-2xl mx-auto">
+          Revolutionary features that redefine how you interact with AI.
+        </Text>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {features.map((feature) => (
+          <FeatureCard
+            icon={feature.icon}
+            title={feature.title}
+            description={feature.description}
+          />
+        ))}
+      </div>
+    </Container>
+  </Section>
+
+  <!-- Benefits Section -->
+  <Section id="benefits" padding="xl" class="bg-gradient-dark">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <Text size="sm" weight="semibold" class="text-living-coral uppercase tracking-wider mb-4">
+            Benefits
+          </Text>
+          <Heading level={2} class="mb-6">
+            Work Faster.<br />Think Clearer.
+          </Heading>
+          <div class="space-y-6">
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-electric-indigo/20 flex items-center justify-center text-2xl">
+                ⚡
+              </div>
+              <div>
+                <Heading level={5} class="mb-2">10x Faster Workflows</Heading>
+                <Text size="sm" class="text-medium-gray">
+                  Eliminate context switching. The interface comes to you, not the other way around.
+                </Text>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-tech-cyan/20 flex items-center justify-center text-2xl">
+                🎯
+              </div>
+              <div>
+                <Heading level={5} class="mb-2">Perfect Context Awareness</Heading>
+                <Text size="sm" class="text-medium-gray">
+                  The AI understands what you're trying to do and provides the perfect interface for it.
+                </Text>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-electric-pink/20 flex items-center justify-center text-2xl">
+                🛡️
+              </div>
+              <div>
+                <Heading level={5} class="mb-2">Complete Privacy</Heading>
+                <Text size="sm" class="text-medium-gray">
+                  Local-first means your data stays yours. No cloud, no tracking, no compromises.
+                </Text>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8">
+            <Button variant="primary" size="lg" href="#waitlist">
+              Get Early Access
+            </Button>
+          </div>
+        </div>
+
+        <div class="relative">
+          <Card class="p-8">
+            <div class="aspect-square bg-gradient-glow rounded-2xl flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-8xl mb-4 animate-pulse">🚀</div>
+                <Text class="text-medium-gray">
+                  Visual representation placeholder
+                </Text>
+              </div>
+            </div>
+          </Card>
+        </div>
+      </div>
+    </Container>
+  </Section>
+
+  <!-- Testimonials Section -->
+  <Section id="testimonials" padding="xl">
+    <Container>
+      <div class="text-center mb-16">
+        <Text size="sm" weight="semibold" class="text-electric-indigo uppercase tracking-wider mb-4">
+          Testimonials
+        </Text>
+        <Heading level={2} class="mb-4">
+          Loved By Early Users
+        </Heading>
+        <Text size="lg" class="text-medium-gray-light max-w-2xl mx-auto">
+          See what beta testers are saying about DeepSync V3.
+        </Text>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {testimonials.map((testimonial) => (
+          <TestimonialCard
+            name={testimonial.name}
+            role={testimonial.role}
+            photo={testimonial.photo}
+            content={testimonial.content}
+            rating={testimonial.rating}
+          />
+        ))}
+      </div>
+    </Container>
+  </Section>
+
+  <!-- FAQ Section -->
+  <Section id="faq" padding="xl" class="bg-dark-gray/30">
+    <Container size="md">
+      <div class="text-center mb-16">
+        <Text size="sm" weight="semibold" class="text-electric-indigo uppercase tracking-wider mb-4">
+          FAQ
+        </Text>
+        <Heading level={2} class="mb-4">
+          Frequently Asked Questions
+        </Heading>
+      </div>
+
+      <div class="space-y-4">
+        {faqs.map((faq) => (
+          <FAQItem question={faq.question} answer={faq.answer} />
+        ))}
+      </div>
+    </Container>
+  </Section>
+
+  <!-- Final CTA Section -->
+  <Section id="waitlist" padding="xl" class="bg-gradient-to-br from-electric-indigo/20 to-neon-purple/20 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-glow opacity-50" />
+    <Container class="relative z-10">
+      <div class="text-center max-w-3xl mx-auto">
+        <Heading level={2} class="mb-6">
+          Ready To Experience<br />The Future Of AI?
+        </Heading>
+        <Text size="xl" class="text-medium-gray-light mb-12">
+          Join the waitlist for exclusive early access to DeepSync V3.
+          Limited spots available in our private beta.
+        </Text>
+
+        <WaitlistForm class="mb-8" />
+
+        <div class="flex items-center justify-center gap-8 text-sm text-medium-gray">
+          <div class="flex items-center gap-2">
+            <span class="text-tech-cyan">✓</span>
+            <span>No credit card required</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-tech-cyan">✓</span>
+            <span>Free for beta testers</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-tech-cyan">✓</span>
+            <span>Cancel anytime</span>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </Section>
+</BaseLayout>

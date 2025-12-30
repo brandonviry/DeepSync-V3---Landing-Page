@@ -1,0 +1,42 @@
+---
+import Button from './ui/Button.astro';
+import Input from './ui/Input.astro';
+
+export interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+---
+
+<form class={`flex flex-col sm:flex-row gap-4 max-w-xl mx-auto ${className}`}>
+  <Input
+    type="email"
+    name="email"
+    placeholder="Enter your email"
+    required
+    class="flex-1"
+  />
+  <Button variant="primary" type="submit" size="md" class="whitespace-nowrap">
+    Join Waitlist
+  </Button>
+</form>
+
+<script>
+  // Client-side form handling
+  const form = document.querySelector('form') as HTMLFormElement;
+  if (form) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const email = formData.get('email');
+
+      // Here you would typically send this to your backend/API
+      console.log('Waitlist signup:', email);
+
+      // Show success message (you can customize this)
+      alert('Thank you for joining the waitlist!');
+      form.reset();
+    });
+  }
+</script>

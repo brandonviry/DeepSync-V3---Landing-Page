@@ -1,0 +1,153 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Container from '../components/ui/Container.astro';
+import Heading from '../components/ui/Heading.astro';
+import Text from '../components/ui/Text.astro';
+---
+
+<BaseLayout
+  title="Terms and Conditions - DeepSync V3"
+  description="Terms and conditions for using DeepSync V3 services."
+>
+  <Section padding="xl">
+    <Container size="md">
+      <Heading level={1} class="mb-6">Terms and Conditions</Heading>
+      <Text size="sm" class="text-medium-gray mb-12">Last Updated: December 5, 2025</Text>
+
+      <div class="prose prose-invert max-w-none space-y-8">
+        <div>
+          <Heading level={2} class="mb-4">1. Acceptance of Terms</Heading>
+          <Text class="text-medium-gray-light">
+            By accessing and using DeepSync V3 ("the Service"), you accept and agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the Service.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">2. Description of Service</Heading>
+          <Text class="text-medium-gray-light">
+            DeepSync V3 is a polymorphic AI agent developed by SYNCRO LABS that adapts its interface in real-time based on user needs. The Service uses local-first architecture to ensure data privacy and zero-latency responses.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">3. Beta Program</Heading>
+          <Text class="text-medium-gray-light mb-4">
+            DeepSync V3 is currently in private beta. By participating in the beta program:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4">
+            <li>You acknowledge that the Service may contain bugs or errors</li>
+            <li>Features may change without notice</li>
+            <li>The Service is provided "as is" without warranties</li>
+            <li>Your access may be terminated at any time</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">4. User Accounts</Heading>
+          <Heading level={3} class="mb-3 text-xl">Registration</Heading>
+          <Text class="text-medium-gray-light mb-4">
+            To access certain features, you may need to create an account. You agree to:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4">
+            <li>Provide accurate and complete information</li>
+            <li>Maintain the security of your account credentials</li>
+            <li>Notify us immediately of any unauthorized access</li>
+            <li>Accept responsibility for all activities under your account</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">5. Acceptable Use</Heading>
+          <Text class="text-medium-gray-light mb-4">
+            You agree not to:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4">
+            <li>Use the Service for any illegal purpose</li>
+            <li>Attempt to gain unauthorized access to any part of the Service</li>
+            <li>Interfere with or disrupt the Service</li>
+            <li>Reverse engineer or attempt to extract source code</li>
+            <li>Use the Service to transmit malware or harmful code</li>
+            <li>Violate any applicable laws or regulations</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">6. Intellectual Property</Heading>
+          <Text class="text-medium-gray-light">
+            All content, features, and functionality of DeepSync V3 are owned by SYNCRO LABS and are protected by international copyright, trademark, and other intellectual property laws.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">7. Privacy and Data</Heading>
+          <Text class="text-medium-gray-light">
+            Our use of your personal information is governed by our Privacy Policy. By using the Service, you consent to such processing and warrant that all data provided by you is accurate.
+          </Text>
+          <Text class="text-medium-gray-light mt-4">
+            DeepSync V3 operates on a local-first architecture, meaning your data is processed locally on your device and never transmitted to our servers.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">8. Limitation of Liability</Heading>
+          <Text class="text-medium-gray-light">
+            To the maximum extent permitted by law, SYNCRO LABS shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the Service.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">9. Disclaimer of Warranties</Heading>
+          <Text class="text-medium-gray-light">
+            The Service is provided "as is" and "as available" without warranties of any kind, either express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">10. Termination</Heading>
+          <Text class="text-medium-gray-light">
+            We reserve the right to terminate or suspend your access to the Service at any time, without prior notice, for any reason, including breach of these Terms.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">11. Changes to Terms</Heading>
+          <Text class="text-medium-gray-light">
+            We reserve the right to modify these Terms at any time. We will notify users of any material changes by posting the new Terms on this page. Your continued use of the Service after changes constitutes acceptance of the new Terms.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">12. Governing Law</Heading>
+          <Text class="text-medium-gray-light">
+            These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which SYNCRO LABS operates, without regard to its conflict of law provisions.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">13. Contact Information</Heading>
+          <Text class="text-medium-gray-light">
+            For questions about these Terms, please contact us:
+          </Text>
+          <div class="mt-4 p-6 bg-white/5 rounded-xl border border-white/10">
+            <Text weight="semibold" class="mb-2">SYNCRO LABS</Text>
+            <Text size="sm" class="text-medium-gray-light">Email: legal@syncrolabs.ai</Text>
+            <Text size="sm" class="text-medium-gray-light">Website: https://deepsync.ai</Text>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-white/10">
+          <Text size="sm" class="text-medium-gray text-center">
+            By using DeepSync V3, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions.
+          </Text>
+        </div>
+      </div>
+    </Container>
+  </Section>
+</BaseLayout>
+
+<style>
+  .prose ul {
+    margin-top: 1rem;
+  }
+</style>

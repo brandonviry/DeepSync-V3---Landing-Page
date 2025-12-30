@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* CSS Custom Properties - DeepSync V3 Charte Graphique */
+@layer base {
+  :root {
+    /* Couleurs Principales */
+    --primary-black: #050505;
+    --electric-indigo: #4B00FF;
+    --living-coral: #FF6B4C;
+    --pure-white: #FFFFFF;
+
+    /* Couleurs Secondaires */
+    --dark-gray: #18181B;
+    --dark-gray-900: #09090B;
+    --dark-gray-800: #0F0F12;
+    --neon-purple: #9333EA;
+    --neon-purple-light: #A855F7;
+    --neon-purple-dark: #7E22CE;
+    --tech-cyan: #22D3EE;
+    --tech-cyan-light: #67E8F9;
+    --tech-cyan-dark: #06B6D4;
+    --electric-pink: #EC4899;
+    --electric-pink-light: #F472B6;
+    --electric-pink-dark: #DB2777;
+    --medium-gray: #71717A;
+    --medium-gray-light: #A1A1AA;
+    --light-gray: #3F3F46;
+    --light-gray-border: #27272A;
+
+    /* Couleurs d'État */
+    --success-green: #22C55E;
+    --warning-orange: #FB923C;
+    --error-red: #EF4444;
+    --info-blue: #3B82F6;
+
+    /* Glassmorphism */
+    --glass-white-10: rgba(255, 255, 255, 0.1);
+    --glass-white-5: rgba(255, 255, 255, 0.05);
+    --glass-black-50: rgba(5, 5, 5, 0.5);
+    --glass-black-80: rgba(5, 5, 5, 0.8);
+    --glass-indigo-20: rgba(75, 0, 255, 0.2);
+    --glass-indigo-10: rgba(75, 0, 255, 0.1);
+
+    /* Polices */
+    --font-heading: 'Space Mono', monospace;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-[#050505] text-white;
+    font-family: var(--font-body);
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-gradient-to-br from-[#4B00FF] to-[#9333EA] bg-clip-text text-transparent;
+  }
+
+  .text-gradient-accent {
+    @apply bg-gradient-to-br from-[#FF6B4C] to-[#EC4899] bg-clip-text text-transparent;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+  }
+
+  .glow-indigo {
+    box-shadow: 0 0 20px rgba(75, 0, 255, 0.5), 0 0 40px rgba(75, 0, 255, 0.3);
+  }
+
+  .glow-coral {
+    box-shadow: 0 0 20px rgba(255, 107, 76, 0.5), 0 0 40px rgba(255, 107, 76, 0.3);
+  }
+}

@@ -1,0 +1,203 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Container from '../components/ui/Container.astro';
+import Heading from '../components/ui/Heading.astro';
+import Text from '../components/ui/Text.astro';
+import Button from '../components/ui/Button.astro';
+import Input from '../components/ui/Input.astro';
+import Card from '../components/ui/Card.astro';
+---
+
+<BaseLayout
+  title="Contact Us - DeepSync V3"
+  description="Get in touch with SYNCRO LABS. We'd love to hear from you about DeepSync V3."
+>
+  <Section padding="xl">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Contact Form -->
+        <div>
+          <Text size="sm" weight="semibold" class="text-electric-indigo uppercase tracking-wider mb-4">
+            Get In Touch
+          </Text>
+          <Heading level={1} class="mb-6">Contact Us</Heading>
+          <Text class="text-medium-gray-light mb-8">
+            Have questions about DeepSync V3? Want to partner with us? We'd love to hear from you.
+          </Text>
+
+          <form class="space-y-6" id="contact-form">
+            <div>
+              <label for="name" class="block text-sm font-medium mb-2">Name *</label>
+              <Input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-medium mb-2">Email *</label>
+              <Input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="company" class="block text-sm font-medium mb-2">Company</label>
+              <Input
+                type="text"
+                id="company"
+                name="company"
+                placeholder="Your company name"
+              />
+            </div>
+
+            <div>
+              <label for="subject" class="block text-sm font-medium mb-2">Subject *</label>
+              <Input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What's this about?"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-medium mb-2">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Tell us more..."
+                required
+                class="w-full px-4 py-3 bg-white/5 border border-light-gray rounded-lg text-white placeholder:text-medium-gray focus:outline-none focus:ring-2 focus:ring-electric-indigo focus:border-transparent transition-all backdrop-blur-sm"
+              ></textarea>
+            </div>
+
+            <Button variant="primary" size="lg" type="submit" class="w-full">
+              Send Message
+            </Button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <div class="space-y-6">
+            <Card class="p-8">
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-electric-indigo/20 flex items-center justify-center text-2xl">
+                  📧
+                </div>
+                <div>
+                  <Heading level={5} class="mb-2">Email</Heading>
+                  <Text size="sm" class="text-medium-gray-light mb-2">
+                    For general inquiries:
+                  </Text>
+                  <a href="mailto:contact@syncrolabs.ai" class="text-electric-indigo hover:underline">
+                    contact@syncrolabs.ai
+                  </a>
+                  <Text size="sm" class="text-medium-gray-light mt-4 mb-2">
+                    For support:
+                  </Text>
+                  <a href="mailto:support@syncrolabs.ai" class="text-electric-indigo hover:underline">
+                    support@syncrolabs.ai
+                  </a>
+                </div>
+              </div>
+            </Card>
+
+            <Card class="p-8">
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-tech-cyan/20 flex items-center justify-center text-2xl">
+                  💼
+                </div>
+                <div>
+                  <Heading level={5} class="mb-2">Partnerships</Heading>
+                  <Text size="sm" class="text-medium-gray-light mb-2">
+                    Interested in partnering with us?
+                  </Text>
+                  <a href="mailto:partnerships@syncrolabs.ai" class="text-tech-cyan hover:underline">
+                    partnerships@syncrolabs.ai
+                  </a>
+                </div>
+              </div>
+            </Card>
+
+            <Card class="p-8">
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-electric-pink/20 flex items-center justify-center text-2xl">
+                  🗞️
+                </div>
+                <div>
+                  <Heading level={5} class="mb-2">Press & Media</Heading>
+                  <Text size="sm" class="text-medium-gray-light mb-2">
+                    For press inquiries and media kit:
+                  </Text>
+                  <a href="mailto:press@syncrolabs.ai" class="text-electric-pink hover:underline">
+                    press@syncrolabs.ai
+                  </a>
+                </div>
+              </div>
+            </Card>
+
+            <Card class="p-8">
+              <div class="flex items-start gap-4">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-living-coral/20 flex items-center justify-center text-2xl">
+                  🌐
+                </div>
+                <div>
+                  <Heading level={5} class="mb-2">Social Media</Heading>
+                  <div class="flex gap-4 mt-4">
+                    <a href="#" class="text-medium-gray hover:text-white transition-colors">
+                      <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-medium-gray hover:text-white transition-colors">
+                      <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                    <a href="#" class="text-medium-gray hover:text-white transition-colors">
+                      <i class="fab fa-github text-xl"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </Card>
+          </div>
+
+          <div class="mt-8 p-6 bg-electric-indigo/10 rounded-xl border border-electric-indigo/30">
+            <Text weight="semibold" class="mb-2">💡 Quick Response</Text>
+            <Text size="sm" class="text-medium-gray-light">
+              We typically respond within 24-48 hours. For urgent matters, please include "URGENT" in your subject line.
+            </Text>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </Section>
+</BaseLayout>
+
+<script>
+  // Client-side form handling
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  if (form) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData);
+
+      // Here you would typically send this to your backend/API
+      console.log('Contact form submission:', data);
+
+      // Show success message
+      alert('Thank you for your message! We\'ll get back to you soon.');
+      form.reset();
+    });
+  }
+</script>

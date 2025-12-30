@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Container from '../components/ui/Container.astro';
+import Heading from '../components/ui/Heading.astro';
+import Text from '../components/ui/Text.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy - DeepSync V3"
+  description="Privacy policy for DeepSync V3. Learn how we protect your data and respect your privacy."
+>
+  <Section padding="xl">
+    <Container size="md">
+      <Heading level={1} class="mb-6">Privacy Policy</Heading>
+      <Text size="sm" class="text-medium-gray mb-12">Last Updated: December 5, 2025</Text>
+
+      <div class="prose prose-invert max-w-none space-y-8">
+        <div>
+          <Heading level={2} class="mb-4">1. Introduction</Heading>
+          <Text class="text-medium-gray-light">
+            At DeepSync V3 by SYNCRO LABS, we take your privacy seriously. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">2. Information We Collect</Heading>
+          <Heading level={3} class="mb-3 text-xl">Personal Information</Heading>
+          <Text class="text-medium-gray-light mb-4">
+            We may collect personal information that you voluntarily provide to us when you:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4">
+            <li>Register for our waitlist</li>
+            <li>Contact us via email or forms</li>
+            <li>Subscribe to our newsletter</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={3} class="mb-3 text-xl">Usage Data</Heading>
+          <Text class="text-medium-gray-light">
+            We automatically collect certain information when you visit our website, including:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4 mt-4">
+            <li>IP address</li>
+            <li>Browser type and version</li>
+            <li>Pages visited</li>
+            <li>Time and date of visit</li>
+            <li>Time spent on pages</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">3. How We Use Your Information</Heading>
+          <Text class="text-medium-gray-light mb-4">
+            We use the information we collect to:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4">
+            <li>Provide and maintain our services</li>
+            <li>Notify you about changes to our services</li>
+            <li>Provide customer support</li>
+            <li>Analyze usage and improve our website</li>
+            <li>Send you updates and marketing communications (with your consent)</li>
+            <li>Detect and prevent fraud</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">4. Local-First Architecture</Heading>
+          <Text class="text-medium-gray-light">
+            DeepSync V3 uses a local-first architecture. This means:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4 mt-4">
+            <li>All AI processing happens on your device</li>
+            <li>Your conversations and data never leave your machine</li>
+            <li>We have no access to your personal content or files</li>
+            <li>Your data remains private and secure by design</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">5. Data Sharing and Disclosure</Heading>
+          <Text class="text-medium-gray-light">
+            We do not sell, trade, or rent your personal information to third parties. We may share your information only in the following circumstances:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4 mt-4">
+            <li>With your explicit consent</li>
+            <li>To comply with legal obligations</li>
+            <li>To protect our rights and safety</li>
+            <li>With service providers who assist our operations (under strict confidentiality)</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">6. Data Security</Heading>
+          <Text class="text-medium-gray-light">
+            We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">7. Your Rights</Heading>
+          <Text class="text-medium-gray-light mb-4">
+            You have the right to:
+          </Text>
+          <ul class="list-disc list-inside text-medium-gray-light space-y-2 ml-4">
+            <li>Access your personal information</li>
+            <li>Correct inaccurate data</li>
+            <li>Request deletion of your data</li>
+            <li>Opt-out of marketing communications</li>
+            <li>Object to data processing</li>
+          </ul>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">8. Cookies</Heading>
+          <Text class="text-medium-gray-light">
+            We use cookies and similar tracking technologies to improve your experience on our website. You can control cookie preferences through your browser settings.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">9. Children's Privacy</Heading>
+          <Text class="text-medium-gray-light">
+            Our services are not intended for children under 13 years of age. We do not knowingly collect personal information from children.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">10. Changes to This Policy</Heading>
+          <Text class="text-medium-gray-light">
+            We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last Updated" date.
+          </Text>
+        </div>
+
+        <div>
+          <Heading level={2} class="mb-4">11. Contact Us</Heading>
+          <Text class="text-medium-gray-light">
+            If you have questions about this Privacy Policy, please contact us at:
+          </Text>
+          <div class="mt-4 p-6 bg-white/5 rounded-xl border border-white/10">
+            <Text weight="semibold" class="mb-2">SYNCRO LABS</Text>
+            <Text size="sm" class="text-medium-gray-light">Email: privacy@syncrolabs.ai</Text>
+            <Text size="sm" class="text-medium-gray-light">Website: https://deepsync.ai</Text>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </Section>
+</BaseLayout>
+
+<style>
+  .prose ul {
+    margin-top: 1rem;
+  }
+</style>

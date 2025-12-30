@@ -1,0 +1,20 @@
+---
+import Card from './ui/Card.astro';
+import Heading from './ui/Heading.astro';
+import Text from './ui/Text.astro';
+
+export interface Props {
+  icon: string;
+  title: string;
+  description: string;
+  class?: string;
+}
+
+const { icon, title, description, class: className = '' } = Astro.props;
+---
+
+<Card class={className}>
+  <div class="text-5xl mb-4">{icon}</div>
+  <Heading level={4} class="mb-3">{title}</Heading>
+  <Text size="sm" class="text-medium-gray">{description}</Text>
+</Card>

@@ -1,0 +1,48 @@
+---
+import Card from './ui/Card.astro';
+import Text from './ui/Text.astro';
+
+export interface Props {
+  name: string;
+  role: string;
+  photo: string;
+  content: string;
+  rating?: number;
+  class?: string;
+}
+
+const {
+  name,
+  role,
+  photo,
+  content,
+  rating = 5,
+  class: className = '',
+} = Astro.props;
+---
+
+<Card class={`${className} flex flex-col`}>
+  {rating && (
+    <div class="flex gap-1 mb-4">
+      {Array.from({ length: rating }).map(() => (
+        <span class="text-warning-orange text-xl">⭐</span>
+      ))}
+    </div>
+  )}
+
+  <Text size="base" class="text-white/90 mb-6 flex-grow">
+    "{content}"
+  </Text>
+
+  <div class="flex items-center gap-4 mt-auto">
+    <img
+      src={photo}
+      alt={name}
+      class="w-12 h-12 rounded-full object-cover border-2 border-electric-indigo/30"
+    />
+    <div>
+      <Text weight="semibold" class="text-white">{name}</Text>
+      <Text size="sm" class="text-medium-gray">{role}</Text>
+    </div>
+  </div>
+</Card>

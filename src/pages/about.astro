@@ -1,0 +1,149 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Container from '../components/ui/Container.astro';
+import Heading from '../components/ui/Heading.astro';
+import Text from '../components/ui/Text.astro';
+import Button from '../components/ui/Button.astro';
+import Card from '../components/ui/Card.astro';
+---
+
+<BaseLayout
+  title="About Us - DeepSync V3 by SYNCRO LABS"
+  description="Learn about SYNCRO LABS and our mission to revolutionize AI interaction with DeepSync V3, the first polymorphic AI agent."
+>
+  <!-- Hero Section -->
+  <Section padding="xl" class="min-h-[60vh] flex items-center">
+    <Container class="text-center">
+      <Text size="sm" weight="semibold" class="text-electric-indigo uppercase tracking-wider mb-4">
+        About SYNCRO LABS
+      </Text>
+      <Heading level={1} class="mb-6">
+        Building The Future<br />Of AI Interaction
+      </Heading>
+      <Text size="xl" class="max-w-3xl mx-auto text-medium-gray-light">
+        We're a deep-tech startup on a mission to revolutionize how humans interact with artificial intelligence.
+      </Text>
+    </Container>
+  </Section>
+
+  <!-- Mission Section -->
+  <Section padding="xl" class="bg-dark-gray/30">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <Heading level={2} class="mb-6">Our Mission</Heading>
+          <Text class="text-medium-gray-light mb-6">
+            At SYNCRO LABS, we believe that AI should adapt to humans, not the other way around. Traditional AI assistants force users into rigid chat interfaces, limiting their potential and slowing down workflows.
+          </Text>
+          <Text class="text-medium-gray-light mb-6">
+            DeepSync V3 changes everything. It's the first polymorphic AI that transforms its interface in real-time to match your exact needs. From chat to spreadsheet to 3D visualization - seamlessly.
+          </Text>
+          <Text class="text-medium-gray-light">
+            We're not just building software. We're creating the future of human-AI collaboration.
+          </Text>
+        </div>
+        <Card class="p-8">
+          <div class="aspect-square bg-gradient-glow rounded-2xl flex items-center justify-center">
+            <div class="text-center">
+              <div class="text-8xl mb-4">🚀</div>
+              <Text weight="semibold" class="text-xl mb-2">Innovation First</Text>
+              <Text size="sm" class="text-medium-gray">Building what's never been done</Text>
+            </div>
+          </div>
+        </Card>
+      </div>
+    </Container>
+  </Section>
+
+  <!-- Values Section -->
+  <Section padding="xl">
+    <Container>
+      <div class="text-center mb-16">
+        <Heading level={2} class="mb-4">Our Values</Heading>
+        <Text size="lg" class="text-medium-gray-light max-w-2xl mx-auto">
+          The principles that guide everything we do.
+        </Text>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <Card class="p-8 text-center">
+          <div class="text-5xl mb-4">🔒</div>
+          <Heading level={4} class="mb-3">Privacy First</Heading>
+          <Text size="sm" class="text-medium-gray-light">
+            Local-first architecture means your data never leaves your device. We have zero access to your conversations or files.
+          </Text>
+        </Card>
+
+        <Card class="p-8 text-center">
+          <div class="text-5xl mb-4">⚡</div>
+          <Heading level={4} class="mb-3">Speed Matters</Heading>
+          <Text size="sm" class="text-medium-gray-light">
+            0ms latency isn't just a goal - it's a requirement. We believe AI should respond at the speed of thought.
+          </Text>
+        </Card>
+
+        <Card class="p-8 text-center">
+          <div class="text-5xl mb-4">🎯</div>
+          <Heading level={4} class="mb-3">User-Centric</Heading>
+          <Text size="sm" class="text-medium-gray-light">
+            Every feature, every design decision is made with one question: Does this make the user's life better?
+          </Text>
+        </Card>
+      </div>
+    </Container>
+  </Section>
+
+  <!-- Technology Section -->
+  <Section padding="xl" class="bg-dark-gray/30">
+    <Container size="md">
+      <div class="text-center mb-12">
+        <Heading level={2} class="mb-4">The Technology</Heading>
+        <Text size="lg" class="text-medium-gray-light">
+          DeepSync V3 is powered by breakthrough innovations in AI and interface design.
+        </Text>
+      </div>
+
+      <div class="space-y-6">
+        <Card class="p-6">
+          <Heading level={4} class="mb-3">Polymorphic Interface Engine</Heading>
+          <Text size="sm" class="text-medium-gray-light">
+            Our proprietary engine can transform the UI in real-time based on context, seamlessly morphing from one interface type to another without losing state.
+          </Text>
+        </Card>
+
+        <Card class="p-6">
+          <Heading level={4} class="mb-3">Local-First Architecture</Heading>
+          <Text size="sm" class="text-medium-gray-light">
+            All processing happens on your device using edge computing. This ensures instant responses, complete privacy, and works offline.
+          </Text>
+        </Card>
+
+        <Card class="p-6">
+          <Heading level={4} class="mb-3">Neural UI Prediction</Heading>
+          <Text size="sm" class="text-medium-gray-light">
+            Machine learning models that anticipate your needs and prepare the interface before you even ask, creating a truly seamless experience.
+          </Text>
+        </Card>
+      </div>
+    </Container>
+  </Section>
+
+  <!-- CTA Section -->
+  <Section padding="xl">
+    <Container class="text-center">
+      <Heading level={2} class="mb-6">Join Us On This Journey</Heading>
+      <Text size="xl" class="text-medium-gray-light mb-12 max-w-2xl mx-auto">
+        We're currently in private beta with limited access. Be among the first to experience the future of AI interaction.
+      </Text>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <Button variant="primary" size="lg" href="/#waitlist">
+          Join the Waitlist
+        </Button>
+        <Button variant="secondary" size="lg" href="/contact">
+          Contact Us
+        </Button>
+      </div>
+    </Container>
+  </Section>
+</BaseLayout>

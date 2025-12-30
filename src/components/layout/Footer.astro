@@ -1,0 +1,87 @@
+---
+import Container from '../ui/Container.astro';
+import Text from '../ui/Text.astro';
+
+export interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+const currentYear = new Date().getFullYear();
+---
+
+<footer class={`bg-dark-gray border-t border-white/5 py-12 ${className}`}>
+  <Container>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+      <!-- Brand -->
+      <div class="md:col-span-2">
+        <a href="/" class="flex items-center gap-2 mb-4">
+          <span class="text-2xl font-heading font-bold text-gradient-primary">
+            DeepSync
+          </span>
+          <span class="px-2 py-1 text-xs font-mono bg-electric-indigo/20 text-electric-indigo rounded">
+            V3
+          </span>
+        </a>
+        <Text size="sm" class="text-medium-gray max-w-md">
+          The first polymorphic AI agent that adapts its interface to your needs in real-time.
+        </Text>
+      </div>
+
+      <!-- Links -->
+      <div>
+        <Text weight="semibold" class="mb-4 text-white">Product</Text>
+        <ul class="space-y-2">
+          <li>
+            <a href="#features" class="text-sm text-medium-gray hover:text-white transition-colors">
+              Features
+            </a>
+          </li>
+          <li>
+            <a href="#benefits" class="text-sm text-medium-gray hover:text-white transition-colors">
+              Benefits
+            </a>
+          </li>
+          <li>
+            <a href="#faq" class="text-sm text-medium-gray hover:text-white transition-colors">
+              FAQ
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <Text weight="semibold" class="mb-4 text-white">Company</Text>
+        <ul class="space-y-2">
+          <li>
+            <a href="/about" class="text-sm text-medium-gray hover:text-white transition-colors">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="/contact" class="text-sm text-medium-gray hover:text-white transition-colors">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+      <Text size="xs" class="text-medium-gray">
+        &copy; {currentYear} SYNCRO LABS. All rights reserved.
+      </Text>
+
+      <div class="flex gap-6">
+        <a href="/privacy" class="text-xs text-medium-gray hover:text-white transition-colors">
+          Privacy Policy
+        </a>
+        <a href="/terms" class="text-xs text-medium-gray hover:text-white transition-colors">
+          Terms & Conditions
+        </a>
+      </div>
+    </div>
+  </Container>
+</footer>

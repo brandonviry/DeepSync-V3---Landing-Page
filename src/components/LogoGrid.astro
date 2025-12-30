@@ -1,0 +1,21 @@
+---
+export interface Props {
+  logos: { name: string; src: string }[];
+  class?: string;
+}
+
+const { logos, class: className = '' } = Astro.props;
+---
+
+<div class={`grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 items-center ${className}`}>
+  {logos.map((logo) => (
+    <div class="flex items-center justify-center opacity-50 hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0">
+      <img
+        src={logo.src}
+        alt={logo.name}
+        class="max-h-12 w-auto"
+        loading="lazy"
+      />
+    </div>
+  ))}
+</div>
